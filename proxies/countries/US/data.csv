@@ -1,4 +1,0 @@
-ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-64.188.29.191,8080,US,United States,Los Angeles,,,,,HTTP,Unknown,0,220,2026-11-27T10:11:03Z
-198.0.198.132,54321,US,United States,Penngrove,,,,,SOCKS4,Unknown,0,1440,2026-11-27T09:03:16Z
-162.214.3.183,3128,US,United States,,,,,,HTTPS,Unknown,0,1120,2026-11-27T06:35:16Z

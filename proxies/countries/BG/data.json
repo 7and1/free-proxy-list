@@ -1,0 +1,132 @@
+{
+  "data": [
+    {
+      "host": "77.238.79.111",
+      "ip": "77.238.79.111",
+      "port": 5678,
+      "delay": 2840,
+      "country_code": "BG",
+      "country_name": "Bulgaria",
+      "city": "Sofia",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-29T04:43:18Z",
+      "last_checked": "2026-11-29T10:14:11Z",
+      "health_score": 0
+    },
+    {
+      "host": "31.13.239.4",
+      "ip": "31.13.239.4",
+      "port": 5678,
+      "delay": 800,
+      "country_code": "BG",
+      "country_name": "Bulgaria",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-29T04:43:15Z",
+      "last_checked": "2026-11-29T10:14:11Z",
+      "health_score": 0
+    },
+    {
+      "host": "85.187.5.66",
+      "ip": "85.187.5.66",
+      "port": 48293,
+      "delay": 840,
+      "country_code": "BG",
+      "country_name": "Bulgaria",
+      "checks_up": 0,
+      "checks_down": 1,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-29T04:43:05Z",
+      "last_checked": "2026-11-29T09:59:51Z",
+      "health_score": 0
+    },
+    {
+      "host": "213.149.156.87",
+      "ip": "213.149.156.87",
+      "port": 5678,
+      "delay": 760,
+      "country_code": "BG",
+      "country_name": "Bulgaria",
+      "city": "Razlog",
+      "checks_up": 0,
+      "checks_down": 1,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-29T04:43:05Z",
+      "last_checked": "2026-11-29T09:59:44Z",
+      "health_score": 0
+    },
+    {
+      "host": "212.5.132.74",
+      "ip": "212.5.132.74",
+      "port": 5678,
+      "delay": 760,
+      "country_code": "BG",
+      "country_name": "Bulgaria",
+      "city": "Sofia",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-29T04:41:09Z",
+      "last_checked": "2026-11-29T10:14:11Z",
+      "health_score": 0
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+58.65.142.254,8125,PK,Pakistan,Faisalabad,,,,,SOCKS4,Unknown,0,3480,2026-11-29T08:27:19Z

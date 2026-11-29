@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "49.0.156.20",
+      "ip": "49.0.156.20",
+      "port": 32000,
+      "delay": 1100,
+      "country_code": "MN",
+      "country_name": "Mongolia",
+      "city": "Ulan Bator",
+      "checks_up": 0,
+      "checks_down": 3,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-29T07:15:10Z",
+      "last_checked": "2026-11-29T10:12:00Z",
+      "health_score": 0
+    }
+  ]
+}

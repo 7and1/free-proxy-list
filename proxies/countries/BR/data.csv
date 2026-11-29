@@ -1,6 +1,3 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-138.255.240.66,40736,BR,Brazil,,,,,,SOCKS4,Unknown,0,3020,2026-11-27T09:05:06Z
-179.189.249.249,5432,BR,Brazil,Recife,,,,,SOCKS4,Unknown,0,3100,2026-11-27T09:03:07Z
-179.189.219.98,4145,BR,Brazil,,,,,,SOCKS4,Unknown,0,820,2026-11-27T07:49:11Z
-167.250.137.129,1080,BR,Brazil,Pedra Branca,,,,,SOCKS4,Unknown,0,640,2026-11-27T07:36:28Z
-177.136.124.45,56113,BR,Brazil,Salvador,,,,,SOCKS4,Unknown,0,2840,2026-11-27T06:57:13Z
+177.136.124.45,56113,BR,Brazil,Salvador,,,,,SOCKS4,Unknown,0,1820,2026-11-29T07:41:33Z
+167.250.137.129,1080,BR,Brazil,Pedra Branca,,,,,SOCKS4,Unknown,0,2700,2026-11-29T07:41:32Z

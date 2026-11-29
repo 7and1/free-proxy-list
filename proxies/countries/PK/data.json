@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "58.65.142.254",
+      "ip": "58.65.142.254",
+      "port": 8125,
+      "delay": 3480,
+      "country_code": "PK",
+      "country_name": "Pakistan",
+      "city": "Faisalabad",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-29T08:27:19Z",
+      "last_checked": "2026-11-29T10:14:11Z",
+      "health_score": 0
+    }
+  ]
+}

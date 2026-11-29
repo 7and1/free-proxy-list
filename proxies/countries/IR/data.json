@@ -1,0 +1,105 @@
+{
+  "data": [
+    {
+      "host": "78.39.253.48",
+      "ip": "78.39.253.48",
+      "port": 8080,
+      "delay": 5100,
+      "country_code": "IR",
+      "country_name": "Iran",
+      "checks_up": 0,
+      "checks_down": 1,
+      "anon": 3,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Anonymous",
+      "uptime": 0,
+      "last_seen": "2026-11-29T08:39:37Z",
+      "last_checked": "2026-11-29T10:10:26Z",
+      "health_score": 0
+    },
+    {
+      "host": "78.38.67.210",
+      "ip": "78.38.67.210",
+      "port": 3636,
+      "delay": 2020,
+      "country_code": "IR",
+      "country_name": "Iran",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-29T08:39:21Z",
+      "last_checked": "2026-11-29T10:14:11Z",
+      "health_score": 0
+    },
+    {
+      "host": "93.118.135.176",
+      "ip": "93.118.135.176",
+      "port": 1080,
+      "delay": 960,
+      "country_code": "IR",
+      "country_name": "Iran",
+      "city": "Tehran",
+      "checks_up": 0,
+      "checks_down": 1,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-29T08:39:20Z",
+      "last_checked": "2026-11-29T10:10:21Z",
+      "health_score": 0
+    },
+    {
+      "host": "188.136.162.131",
+      "ip": "188.136.162.131",
+      "port": 8080,
+      "delay": 5730,
+      "country_code": "IR",
+      "country_name": "Iran",
+      "checks_up": 39,
+      "checks_down": 191,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 16,
+      "last_seen": "2026-11-27T20:43:46Z",
+      "last_checked": "2026-11-29T09:56:29Z",
+      "health_score": 0
+    }
+  ]
+}

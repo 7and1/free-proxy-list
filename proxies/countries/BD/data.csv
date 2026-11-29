@@ -1,3 +1,4 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-103.167.40.54,1080,BD,Bangladesh,,,,,,SOCKS4,Unknown,0,2340,2026-11-27T09:03:11Z
-202.5.47.60,1080,BD,Bangladesh,,,,,,HTTP,Unknown,17,5829,2026-11-27T03:05:20Z
+123.200.15.226,1080,BD,Bangladesh,,,,,,SOCKS4,Unknown,0,5100,2026-11-29T09:48:17Z
+203.188.245.98,52837,BD,Bangladesh,,,,,,SOCKS4,Unknown,0,1240,2026-11-29T06:21:06Z
+103.197.48.208,1080,BD,Bangladesh,,,,,,SOCKS5,Unknown,7,5622,2026-11-28T15:41:21Z

@@ -4,11 +4,11 @@
       "host": "160.119.159.98",
       "ip": "160.119.159.98",
       "port": 1080,
-      "delay": 2320,
+      "delay": 1320,
       "country_code": "MZ",
       "country_name": "Mozambique",
       "checks_up": 0,
-      "checks_down": 1,
+      "checks_down": 3,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -21,8 +21,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-27T05:53:18Z",
-      "last_checked": "2026-11-27T10:45:38Z",
+      "last_seen": "2026-11-29T07:05:18Z",
+      "last_checked": "2026-11-29T10:12:00Z",
       "health_score": 0
     }
   ]

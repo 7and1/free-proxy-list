@@ -4,12 +4,12 @@
       "host": "188.150.229.60",
       "ip": "188.150.229.60",
       "port": 5678,
-      "delay": 2700,
+      "delay": 680,
       "country_code": "SE",
       "country_name": "Sweden",
       "city": "Malm?",
       "checks_up": 0,
-      "checks_down": 3,
+      "checks_down": 4,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -22,8 +22,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-27T09:05:06Z",
-      "last_checked": "2026-11-27T10:42:52Z",
+      "last_seen": "2026-11-29T08:17:09Z",
+      "last_checked": "2026-11-29T10:03:27Z",
       "health_score": 0
     }
   ]

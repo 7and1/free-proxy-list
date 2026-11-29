@@ -8,7 +8,7 @@
       "country_code": "DE",
       "country_name": "Germany",
       "checks_up": 0,
-      "checks_down": 2,
+      "checks_down": 1,
       "anon": 4,
       "http": 0,
       "ssl": 1,
@@ -21,34 +21,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-27T05:01:14Z",
-      "last_checked": "2026-11-27T10:46:22Z",
-      "health_score": 0
-    },
-    {
-      "host": "5.75.133.113",
-      "ip": "5.75.133.113",
-      "port": 10803,
-      "delay": 2544,
-      "country_code": "DE",
-      "country_name": "Germany",
-      "city": "Nuremberg",
-      "checks_up": 6504,
-      "checks_down": 4090,
-      "anon": 0,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 0,
-      "socks5": 1,
-      "protocols": [
-        "SOCKS5"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Transparent",
-      "uptime": 61,
-      "last_seen": "2026-11-26T02:19:10Z",
-      "last_checked": "2026-11-27T10:34:50Z",
+      "last_seen": "2026-11-29T07:52:54Z",
+      "last_checked": "2026-11-29T10:00:21Z",
       "health_score": 0
     }
   ]

@@ -1,10 +1,10 @@
 {
   "data": [
     {
-      "host": "203.156.190.5",
-      "ip": "203.156.190.5",
-      "port": 5678,
-      "delay": 5100,
+      "host": "203.172.120.179",
+      "ip": "203.172.120.179",
+      "port": 1080,
+      "delay": 3400,
       "country_code": "TH",
       "country_name": "Thailand",
       "checks_up": 0,
@@ -21,44 +21,19 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-27T05:45:19Z",
-      "last_checked": "2026-11-27T10:39:46Z",
-      "health_score": 0
-    },
-    {
-      "host": "203.172.120.179",
-      "ip": "203.172.120.179",
-      "port": 1080,
-      "delay": 2480,
-      "country_code": "TH",
-      "country_name": "Thailand",
-      "checks_up": 0,
-      "checks_down": 3,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-11-27T05:07:07Z",
-      "last_checked": "2026-11-27T10:38:11Z",
+      "last_seen": "2026-11-29T08:37:08Z",
+      "last_checked": "2026-11-29T10:05:28Z",
       "health_score": 0
     },
     {
       "host": "171.4.85.65",
       "ip": "171.4.85.65",
       "port": 5678,
-      "delay": 1240,
+      "delay": 2280,
       "country_code": "TH",
       "country_name": "Thailand",
       "checks_up": 0,
-      "checks_down": 3,
+      "checks_down": 1,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -71,8 +46,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-27T05:05:06Z",
-      "last_checked": "2026-11-27T10:38:11Z",
+      "last_seen": "2026-11-29T07:41:31Z",
+      "last_checked": "2026-11-29T10:10:21Z",
       "health_score": 0
     }
   ]
