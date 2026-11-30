@@ -4,11 +4,11 @@
       "host": "89.43.31.134",
       "ip": "89.43.31.134",
       "port": 3128,
-      "delay": 900,
+      "delay": 1280,
       "country_code": "TR",
       "country_name": "Turkey",
       "checks_up": 0,
-      "checks_down": 1,
+      "checks_down": 2,
       "anon": 4,
       "http": 0,
       "ssl": 1,
@@ -21,8 +21,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-29T07:41:35Z",
-      "last_checked": "2026-11-29T10:00:21Z",
+      "last_seen": "2026-11-30T08:01:15Z",
+      "last_checked": "2026-11-30T11:27:01Z",
       "health_score": 0
     }
   ]

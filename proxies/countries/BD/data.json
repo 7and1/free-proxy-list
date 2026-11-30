@@ -1,39 +1,14 @@
 {
   "data": [
     {
-      "host": "123.200.15.226",
-      "ip": "123.200.15.226",
-      "port": 1080,
-      "delay": 5100,
-      "country_code": "BD",
-      "country_name": "Bangladesh",
-      "checks_up": 0,
-      "checks_down": 2,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-11-29T09:48:17Z",
-      "last_checked": "2026-11-29T10:08:57Z",
-      "health_score": 0
-    },
-    {
       "host": "203.188.245.98",
       "ip": "203.188.245.98",
       "port": 52837,
-      "delay": 1240,
+      "delay": 2240,
       "country_code": "BD",
       "country_name": "Bangladesh",
       "checks_up": 0,
-      "checks_down": 2,
+      "checks_down": 4,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -46,33 +21,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-29T06:21:06Z",
-      "last_checked": "2026-11-29T10:04:47Z",
-      "health_score": 0
-    },
-    {
-      "host": "103.197.48.208",
-      "ip": "103.197.48.208",
-      "port": 1080,
-      "delay": 5622,
-      "country_code": "BD",
-      "country_name": "Bangladesh",
-      "checks_up": 9,
-      "checks_down": 119,
-      "anon": 0,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 0,
-      "socks5": 1,
-      "protocols": [
-        "SOCKS5"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Transparent",
-      "uptime": 7,
-      "last_seen": "2026-11-28T15:41:21Z",
-      "last_checked": "2026-11-29T10:01:30Z",
+      "last_seen": "2026-11-30T09:03:13Z",
+      "last_checked": "2026-11-30T11:19:19Z",
       "health_score": 0
     }
   ]

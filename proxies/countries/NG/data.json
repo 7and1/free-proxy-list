@@ -1,14 +1,14 @@
 {
   "data": [
     {
-      "host": "182.93.75.162",
-      "ip": "182.93.75.162",
+      "host": "102.36.231.77",
+      "ip": "102.36.231.77",
       "port": 1080,
-      "delay": 2340,
-      "country_code": "NP",
-      "country_name": "Nepal",
+      "delay": 3300,
+      "country_code": "NG",
+      "country_name": "Nigeria",
       "checks_up": 0,
-      "checks_down": 2,
+      "checks_down": 3,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -21,8 +21,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-29T10:03:17Z",
-      "last_checked": "2026-11-29T10:14:10Z",
+      "last_seen": "2026-11-30T10:23:17Z",
+      "last_checked": "2026-11-30T11:12:26Z",
       "health_score": 0
     }
   ]

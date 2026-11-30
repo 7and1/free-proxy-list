@@ -1,32 +1,6 @@
 {
   "data": [
     {
-      "host": "203.95.198.185",
-      "ip": "203.95.198.185",
-      "port": 8080,
-      "delay": 940,
-      "country_code": "KH",
-      "country_name": "Cambodia",
-      "city": "Phnom Penh",
-      "checks_up": 0,
-      "checks_down": 2,
-      "anon": 4,
-      "http": 1,
-      "ssl": 0,
-      "socks4": 0,
-      "socks5": 0,
-      "protocols": [
-        "HTTP"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-11-29T07:59:06Z",
-      "last_checked": "2026-11-29T10:14:16Z",
-      "health_score": 0
-    },
-    {
       "host": "203.95.196.176",
       "ip": "203.95.196.176",
       "port": 8080,
@@ -35,7 +9,7 @@
       "country_name": "Cambodia",
       "city": "Phnom Penh",
       "checks_up": 0,
-      "checks_down": 2,
+      "checks_down": 3,
       "anon": 4,
       "http": 1,
       "ssl": 0,
@@ -48,8 +22,60 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-29T05:55:07Z",
-      "last_checked": "2026-11-29T10:14:16Z",
+      "last_seen": "2026-11-30T11:03:07Z",
+      "last_checked": "2026-11-30T11:23:42Z",
+      "health_score": 0
+    },
+    {
+      "host": "111.90.179.150",
+      "ip": "111.90.179.150",
+      "port": 1080,
+      "delay": 1180,
+      "country_code": "KH",
+      "country_name": "Cambodia",
+      "city": "Phnom Penh",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-11-30T07:35:06Z",
+      "last_checked": "2026-11-30T11:07:51Z",
+      "health_score": 0
+    },
+    {
+      "host": "202.62.50.52",
+      "ip": "202.62.50.52",
+      "port": 1080,
+      "delay": 2024,
+      "country_code": "KH",
+      "country_name": "Cambodia",
+      "city": "Phnom Penh",
+      "checks_up": 1376,
+      "checks_down": 4117,
+      "anon": 0,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 1,
+      "protocols": [
+        "SOCKS5"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 25,
+      "last_seen": "2026-11-29T17:48:55Z",
+      "last_checked": "2026-11-30T11:11:03Z",
       "health_score": 0
     }
   ]

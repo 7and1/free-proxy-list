@@ -1,3 +1,7 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-177.136.124.45,56113,BR,Brazil,Salvador,,,,,SOCKS4,Unknown,0,1820,2026-11-29T07:41:33Z
-167.250.137.129,1080,BR,Brazil,Pedra Branca,,,,,SOCKS4,Unknown,0,2700,2026-11-29T07:41:32Z
+187.87.35.148,4153,BR,Brazil,Feira de Santana,,,,,SOCKS4,Unknown,0,680,2026-11-30T09:45:05Z
+177.131.121.234,5432,BR,Brazil,Chapec?,,,,,SOCKS4,Unknown,0,1920,2026-11-30T09:03:06Z
+131.161.68.38,35944,BR,Brazil,Rio de Janeiro,,,,,SOCKS4,Unknown,0,3840,2026-11-30T08:13:18Z
+177.55.191.22,60606,BR,Brazil,Pedro Leopoldo,,,,,SOCKS4,Unknown,0,780,2026-11-30T07:43:05Z
+177.136.124.45,56113,BR,Brazil,Salvador,,,,,SOCKS4,Unknown,0,1800,2026-11-30T07:03:16Z
+200.196.63.134,4145,BR,Brazil,Rio de Janeiro,,,,,SOCKS4,Unknown,0,760,2026-11-30T06:43:17Z

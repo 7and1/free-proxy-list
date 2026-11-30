@@ -1,0 +1,4 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+202.179.88.233,51951,IN,India,Mumbai,,,,,SOCKS4,Unknown,0,2140,2026-11-30T09:49:13Z
+115.187.50.40,5678,IN,India,Kolkata,,,,,SOCKS4,Unknown,0,1400,2026-11-30T07:55:01Z
+150.107.253.62,1111,IN,India,Surat,,,,,HTTP,Unknown,14,5531,2026-11-30T03:49:21Z

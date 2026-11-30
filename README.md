@@ -7,19 +7,19 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Updated-Daily-16a34a" alt="Updated daily">
   <a href="https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/all/data.txt">
-    <img src="https://img.shields.io/badge/all-17951-2563eb" alt="All proxies">
+    <img src="https://img.shields.io/badge/all-18546-2563eb" alt="All proxies">
   </a>
   <a href="https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/http/data.txt">
-    <img src="https://img.shields.io/badge/http-14161-2563eb" alt="HTTP proxies">
+    <img src="https://img.shields.io/badge/http-14515-2563eb" alt="HTTP proxies">
   </a>
   <a href="https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/https/data.txt">
-    <img src="https://img.shields.io/badge/https-320-2563eb" alt="HTTPS proxies">
+    <img src="https://img.shields.io/badge/https-584-2563eb" alt="HTTPS proxies">
   </a>
   <a href="https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks4/data.txt">
-    <img src="https://img.shields.io/badge/socks4-40-2563eb" alt="SOCKS4 proxies">
+    <img src="https://img.shields.io/badge/socks4-50-2563eb" alt="SOCKS4 proxies">
   </a>
   <a href="https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks5/data.txt">
-    <img src="https://img.shields.io/badge/socks5-3728-2563eb" alt="SOCKS5 proxies">
+    <img src="https://img.shields.io/badge/socks5-3957-2563eb" alt="SOCKS5 proxies">
   </a>
 </p>
 
@@ -27,7 +27,7 @@
 
 Daily snapshot of public proxy endpoints exported from Socks5Proxies.com.
 
-> Latest snapshot: **17951** proxies from **26** countries at **Nov 29, 2026, 10:14 AM**.
+> Latest snapshot: **18546** proxies from **25** countries at **Nov 30, 2026, 11:24 AM**.
 
 ## Why this repo exists
 
@@ -47,11 +47,11 @@ These files are served from jsDelivr on top of this repository.
 
 | Type | Count | JSON | TXT | CSV |
 | --- | ---: | --- | --- | --- |
-| All Proxies | 17951 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/all/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/all/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/all/data.csv) |
-| HTTP Proxies | 14161 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/http/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/http/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/http/data.csv) |
-| HTTPS Proxies | 320 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/https/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/https/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/https/data.csv) |
-| SOCKS4 Proxies | 40 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks4/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks4/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks4/data.csv) |
-| SOCKS5 Proxies | 3728 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks5/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks5/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks5/data.csv) |
+| All Proxies | 18546 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/all/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/all/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/all/data.csv) |
+| HTTP Proxies | 14515 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/http/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/http/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/http/data.csv) |
+| HTTPS Proxies | 584 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/https/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/https/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/https/data.csv) |
+| SOCKS4 Proxies | 50 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks4/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks4/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks4/data.csv) |
+| SOCKS5 Proxies | 3957 | [data.json](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks5/data.json) | [data.txt](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks5/data.txt) | [data.csv](https://cdn.jsdelivr.net/gh/newbie-learn-coding/free-proxy-list@main/proxies/protocols/socks5/data.csv) |
 
 
 More country splits: [browse `proxies/countries/`](https://github.com/newbie-learn-coding/free-proxy-list/tree/main/proxies/countries)

@@ -1,2 +1,2 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-103.99.175.54,8080,PG,Papua New Guinea,,,,,,HTTP,Unknown,0,4260,2026-11-29T06:43:10Z
+43.155.215.149,20000,KR,Korea,Seoul,,,,,SOCKS5,Unknown,18,1302,2026-11-30T06:58:56Z
