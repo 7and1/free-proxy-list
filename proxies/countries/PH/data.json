@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "103.167.116.166",
+      "ip": "103.167.116.166",
+      "port": 8087,
+      "delay": 9054,
+      "country_code": "PH",
+      "country_name": "Philippines",
+      "city": "Makati City",
+      "checks_up": 2056,
+      "checks_down": 3910,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 34,
+      "last_seen": "2026-12-07T08:13:24Z",
+      "last_checked": "2026-12-07T11:22:19Z",
+      "health_score": 0
+    }
+  ]
+}

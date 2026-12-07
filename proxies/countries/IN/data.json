@@ -1,10 +1,36 @@
 {
   "data": [
     {
-      "host": "202.179.88.233",
-      "ip": "202.179.88.233",
-      "port": 51951,
-      "delay": 2140,
+      "host": "106.51.36.181",
+      "ip": "106.51.36.181",
+      "port": 8080,
+      "delay": 1941,
+      "country_code": "IN",
+      "country_name": "India",
+      "city": "Bengaluru",
+      "checks_up": 6,
+      "checks_down": 0,
+      "anon": 4,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 100,
+      "last_seen": "2026-12-07T11:15:15Z",
+      "last_checked": "2026-12-07T11:25:48Z",
+      "health_score": 85
+    },
+    {
+      "host": "122.15.255.229",
+      "ip": "122.15.255.229",
+      "port": 60606,
+      "delay": 4460,
       "country_code": "IN",
       "country_name": "India",
       "city": "Mumbai",
@@ -22,60 +48,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-11-30T09:49:13Z",
-      "last_checked": "2026-11-30T11:22:24Z",
-      "health_score": 0
-    },
-    {
-      "host": "115.187.50.40",
-      "ip": "115.187.50.40",
-      "port": 5678,
-      "delay": 1400,
-      "country_code": "IN",
-      "country_name": "India",
-      "city": "Kolkata",
-      "checks_up": 0,
-      "checks_down": 2,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-11-30T07:55:01Z",
-      "last_checked": "2026-11-30T11:16:13Z",
-      "health_score": 0
-    },
-    {
-      "host": "150.107.253.62",
-      "ip": "150.107.253.62",
-      "port": 1111,
-      "delay": 5531,
-      "country_code": "IN",
-      "country_name": "India",
-      "city": "Surat",
-      "checks_up": 631,
-      "checks_down": 3705,
-      "anon": 0,
-      "http": 1,
-      "ssl": 0,
-      "socks4": 0,
-      "socks5": 0,
-      "protocols": [
-        "HTTP"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Transparent",
-      "uptime": 14,
-      "last_seen": "2026-11-30T03:49:21Z",
-      "last_checked": "2026-11-30T11:12:12Z",
+      "last_seen": "2026-12-07T06:27:36Z",
+      "last_checked": "2026-12-07T11:15:24Z",
       "health_score": 0
     }
   ]

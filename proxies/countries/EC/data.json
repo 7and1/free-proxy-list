@@ -1,16 +1,16 @@
 {
   "data": [
     {
-      "host": "45.186.6.104",
-      "ip": "45.186.6.104",
-      "port": 3128,
-      "delay": 925,
+      "host": "45.71.114.147",
+      "ip": "45.71.114.147",
+      "port": 999,
+      "delay": 8895,
       "country_code": "EC",
       "country_name": "Ecuador",
-      "city": "Quito",
-      "checks_up": 53,
-      "checks_down": 75,
-      "anon": 3,
+      "city": "Guayaquil",
+      "checks_up": 204,
+      "checks_down": 3692,
+      "anon": 0,
       "http": 1,
       "ssl": 0,
       "socks4": 0,
@@ -20,10 +20,10 @@
       ],
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
-      "reported_anonymity_level": "Anonymous",
-      "uptime": 41,
-      "last_seen": "2026-11-30T07:51:15Z",
-      "last_checked": "2026-11-30T11:12:15Z",
+      "reported_anonymity_level": "Transparent",
+      "uptime": 5,
+      "last_seen": "2026-12-06T20:03:25Z",
+      "last_checked": "2026-12-07T11:16:46Z",
       "health_score": 0
     }
   ]

@@ -1,7 +1,7 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-202.146.230.102,1080,ID,Indonesia,,,,,,SOCKS4,Unknown,0,1140,2026-11-30T09:45:06Z
-103.88.204.70,1080,ID,Indonesia,,,,,,SOCKS4,Unknown,0,4000,2026-11-30T07:55:08Z
-112.78.138.164,5678,ID,Indonesia,,,,,,SOCKS4,Unknown,0,2120,2026-11-30T07:54:59Z
-103.23.100.9,1080,ID,Indonesia,,,,,,SOCKS4,Unknown,0,1120,2026-11-30T07:54:56Z
-115.85.84.90,1080,ID,Indonesia,West Jakarta,,,,,SOCKS4,Unknown,0,1060,2026-11-30T07:54:55Z
-45.198.11.219,9191,ID,Indonesia,,,,,,HTTP,Unknown,22,4086,2026-11-29T15:04:54Z
+36.89.126.123,1080,ID,Indonesia,Central Jakarta,,,,,SOCKS4,Unknown,0,1200,2026-12-07T10:31:10Z
+36.95.82.69,1080,ID,Indonesia,Central Jakarta,,,,,SOCKS4,Unknown,0,5100,2026-12-07T06:33:16Z
+103.157.116.179,10810,ID,Indonesia,Probolinggo,,,,,SOCKS4,Unknown,0,1180,2026-12-07T06:27:33Z
+103.23.100.9,1080,ID,Indonesia,,,,,,SOCKS4,Unknown,0,3160,2026-12-07T06:25:19Z
+103.75.54.125,1080,ID,Indonesia,Sidoarjo,,,,,SOCKS4,Unknown,0,2140,2026-12-07T06:05:13Z
+203.83.43.120,1080,ID,Indonesia,East Jakarta,,,,,SOCKS5,Unknown,38,3565,2026-12-07T01:49:14Z

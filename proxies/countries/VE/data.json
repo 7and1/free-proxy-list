@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "154.59.56.74",
+      "ip": "154.59.56.74",
+      "port": 999,
+      "delay": 5684,
+      "country_code": "VE",
+      "country_name": "Venezuela",
+      "checks_up": 21914,
+      "checks_down": 8438,
+      "anon": 4,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 72,
+      "last_seen": "2026-12-07T06:23:23Z",
+      "last_checked": "2026-12-07T11:09:24Z",
+      "health_score": 0
+    }
+  ]
+}
