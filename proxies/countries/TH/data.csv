@@ -1,3 +1,2 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-203.172.120.179,1080,TH,Thailand,,,,,,SOCKS4,Unknown,0,2340,2026-12-07T10:13:15Z
-203.156.190.5,5678,TH,Thailand,,,,,,SOCKS4,Unknown,0,4380,2026-12-07T07:07:17Z
+182.53.96.56,4145,TH,Thailand,Bangkok,,,,,SOCKS4,Unknown,0,4320,2026-12-08T08:22:37Z

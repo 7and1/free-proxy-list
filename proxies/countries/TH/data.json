@@ -1,37 +1,13 @@
 {
   "data": [
     {
-      "host": "203.172.120.179",
-      "ip": "203.172.120.179",
-      "port": 1080,
-      "delay": 2340,
+      "host": "182.53.96.56",
+      "ip": "182.53.96.56",
+      "port": 4145,
+      "delay": 4320,
       "country_code": "TH",
       "country_name": "Thailand",
-      "checks_up": 0,
-      "checks_down": 1,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-07T10:13:15Z",
-      "last_checked": "2026-12-07T11:20:11Z",
-      "health_score": 0
-    },
-    {
-      "host": "203.156.190.5",
-      "ip": "203.156.190.5",
-      "port": 5678,
-      "delay": 4380,
-      "country_code": "TH",
-      "country_name": "Thailand",
+      "city": "Bangkok",
       "checks_up": 0,
       "checks_down": 3,
       "anon": 4,
@@ -46,8 +22,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-07T07:07:17Z",
-      "last_checked": "2026-12-07T11:19:59Z",
+      "last_seen": "2026-12-08T08:22:37Z",
+      "last_checked": "2026-12-08T12:57:25Z",
       "health_score": 0
     }
   ]

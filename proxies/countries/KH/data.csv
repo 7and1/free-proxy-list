@@ -1,0 +1,3 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+203.95.198.185,8080,KH,Cambodia,Phnom Penh,,,,,HTTP,Unknown,0,1660,2026-12-08T12:58:42Z
+103.216.50.210,1080,KH,Cambodia,Phnom Penh,,,,,SOCKS4,Unknown,0,5100,2026-12-08T10:48:28Z

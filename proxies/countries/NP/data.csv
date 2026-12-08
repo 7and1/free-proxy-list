@@ -1,5 +1,2 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-110.34.2.225,1080,NP,Nepal,Nepalgunj,,,,,SOCKS4,Unknown,0,2200,2026-12-07T09:35:07Z
-124.41.196.3,1080,NP,Nepal,Patan,,,,,SOCKS4,Unknown,0,2380,2026-12-07T09:35:03Z
-110.34.8.100,1080,NP,Nepal,Nepalgunj,,,,,SOCKS4,Unknown,0,2400,2026-12-07T09:29:14Z
-182.93.75.162,1080,NP,Nepal,,,,,,SOCKS4,Unknown,0,5100,2026-12-07T06:35:21Z
+110.34.8.100,1080,NP,Nepal,Nepalgunj,,,,,SOCKS4,Unknown,0,2400,2026-12-08T07:33:11Z

@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "193.43.159.161",
+      "ip": "193.43.159.161",
+      "port": 1080,
+      "delay": 1900,
+      "country_code": "SY",
+      "country_name": "Syrian Arab Republic",
+      "checks_up": 0,
+      "checks_down": 4,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-08T10:48:30Z",
+      "last_checked": "2026-12-08T12:58:20Z",
+      "health_score": 0
+    }
+  ]
+}

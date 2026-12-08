@@ -1,39 +1,14 @@
 {
   "data": [
     {
-      "host": "110.242.70.68",
-      "ip": "110.242.70.68",
-      "port": 443,
-      "delay": 2160,
-      "country_code": "CN",
-      "country_name": "China",
-      "checks_up": 0,
-      "checks_down": 4,
-      "anon": 4,
-      "http": 0,
-      "ssl": 1,
-      "socks4": 0,
-      "socks5": 0,
-      "protocols": [
-        "HTTPS"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-07T09:45:21Z",
-      "last_checked": "2026-12-07T11:19:31Z",
-      "health_score": 0
-    },
-    {
       "host": "118.145.156.224",
       "ip": "118.145.156.224",
       "port": 7890,
-      "delay": 920,
+      "delay": 880,
       "country_code": "CN",
       "country_name": "China",
       "checks_up": 0,
-      "checks_down": 4,
+      "checks_down": 1,
       "anon": 4,
       "http": 1,
       "ssl": 1,
@@ -49,8 +24,59 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-07T09:09:08Z",
-      "last_checked": "2026-12-07T11:19:30Z",
+      "last_seen": "2026-12-08T11:51:12Z",
+      "last_checked": "2026-12-08T12:59:59Z",
+      "health_score": 0
+    },
+    {
+      "host": "58.246.79.38",
+      "ip": "58.246.79.38",
+      "port": 6080,
+      "delay": 1600,
+      "country_code": "CN",
+      "country_name": "China",
+      "city": "Shanghai",
+      "checks_up": 0,
+      "checks_down": 4,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-08T10:39:09Z",
+      "last_checked": "2026-12-08T13:03:44Z",
+      "health_score": 0
+    },
+    {
+      "host": "175.155.178.210",
+      "ip": "175.155.178.210",
+      "port": 1080,
+      "delay": 8080,
+      "country_code": "CN",
+      "country_name": "China",
+      "checks_up": 3,
+      "checks_down": 24,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 1,
+      "protocols": [
+        "SOCKS5"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 11,
+      "last_seen": "2026-12-08T02:21:03Z",
+      "last_checked": "2026-12-08T12:51:06Z",
       "health_score": 0
     }
   ]

@@ -1,58 +1,6 @@
 {
   "data": [
     {
-      "host": "110.34.2.225",
-      "ip": "110.34.2.225",
-      "port": 1080,
-      "delay": 2200,
-      "country_code": "NP",
-      "country_name": "Nepal",
-      "city": "Nepalgunj",
-      "checks_up": 0,
-      "checks_down": 2,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-07T09:35:07Z",
-      "last_checked": "2026-12-07T11:24:06Z",
-      "health_score": 0
-    },
-    {
-      "host": "124.41.196.3",
-      "ip": "124.41.196.3",
-      "port": 1080,
-      "delay": 2380,
-      "country_code": "NP",
-      "country_name": "Nepal",
-      "city": "Patan",
-      "checks_up": 0,
-      "checks_down": 2,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-07T09:35:03Z",
-      "last_checked": "2026-12-07T11:24:06Z",
-      "health_score": 0
-    },
-    {
       "host": "110.34.8.100",
       "ip": "110.34.8.100",
       "port": 1080,
@@ -61,31 +9,6 @@
       "country_name": "Nepal",
       "city": "Nepalgunj",
       "checks_up": 0,
-      "checks_down": 1,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-07T09:29:14Z",
-      "last_checked": "2026-12-07T11:20:11Z",
-      "health_score": 0
-    },
-    {
-      "host": "182.93.75.162",
-      "ip": "182.93.75.162",
-      "port": 1080,
-      "delay": 5100,
-      "country_code": "NP",
-      "country_name": "Nepal",
-      "checks_up": 0,
       "checks_down": 2,
       "anon": 4,
       "http": 0,
@@ -99,8 +22,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-07T06:35:21Z",
-      "last_checked": "2026-12-07T11:15:24Z",
+      "last_seen": "2026-12-08T07:33:11Z",
+      "last_checked": "2026-12-08T13:01:14Z",
       "health_score": 0
     }
   ]

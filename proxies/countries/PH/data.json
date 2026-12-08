@@ -1,15 +1,15 @@
 {
   "data": [
     {
-      "host": "103.167.116.166",
-      "ip": "103.167.116.166",
-      "port": 8087,
-      "delay": 9054,
+      "host": "180.190.76.170",
+      "ip": "180.190.76.170",
+      "port": 8082,
+      "delay": 6948,
       "country_code": "PH",
       "country_name": "Philippines",
-      "city": "Makati City",
-      "checks_up": 2056,
-      "checks_down": 3910,
+      "city": "Cagayan de Oro",
+      "checks_up": 21,
+      "checks_down": 19,
       "anon": 0,
       "http": 1,
       "ssl": 0,
@@ -21,9 +21,9 @@
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
       "reported_anonymity_level": "Transparent",
-      "uptime": 34,
-      "last_seen": "2026-12-07T08:13:24Z",
-      "last_checked": "2026-12-07T11:22:19Z",
+      "uptime": 52,
+      "last_seen": "2026-12-08T10:26:50Z",
+      "last_checked": "2026-12-08T12:58:56Z",
       "health_score": 0
     }
   ]

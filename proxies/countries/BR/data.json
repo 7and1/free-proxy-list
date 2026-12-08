@@ -1,15 +1,15 @@
 {
   "data": [
     {
-      "host": "167.250.137.129",
-      "ip": "167.250.137.129",
-      "port": 1080,
-      "delay": 1720,
+      "host": "200.196.63.134",
+      "ip": "200.196.63.134",
+      "port": 4145,
+      "delay": 1800,
       "country_code": "BR",
       "country_name": "Brazil",
-      "city": "Pedra Branca",
+      "city": "Rio de Janeiro",
       "checks_up": 0,
-      "checks_down": 1,
+      "checks_down": 3,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -22,34 +22,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-07T10:11:06Z",
-      "last_checked": "2026-12-07T11:20:11Z",
-      "health_score": 0
-    },
-    {
-      "host": "177.131.121.234",
-      "ip": "177.131.121.234",
-      "port": 5432,
-      "delay": 1960,
-      "country_code": "BR",
-      "country_name": "Brazil",
-      "city": "Chapec?",
-      "checks_up": 0,
-      "checks_down": 2,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-07T06:27:33Z",
-      "last_checked": "2026-12-07T11:15:24Z",
+      "last_seen": "2026-12-08T11:03:14Z",
+      "last_checked": "2026-12-08T12:57:25Z",
       "health_score": 0
     }
   ]

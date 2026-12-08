@@ -1,15 +1,15 @@
 {
   "data": [
     {
-      "host": "177.253.226.210",
-      "ip": "177.253.226.210",
-      "port": 1080,
-      "delay": 3520,
+      "host": "177.253.136.162",
+      "ip": "177.253.136.162",
+      "port": 5678,
+      "delay": 3580,
       "country_code": "CO",
       "country_name": "Colombia",
       "city": "Medell?n",
       "checks_up": 0,
-      "checks_down": 1,
+      "checks_down": 4,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -22,8 +22,34 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-07T06:09:14Z",
-      "last_checked": "2026-12-07T11:24:52Z",
+      "last_seen": "2026-12-08T10:48:29Z",
+      "last_checked": "2026-12-08T12:58:20Z",
+      "health_score": 0
+    },
+    {
+      "host": "181.57.178.146",
+      "ip": "181.57.178.146",
+      "port": 1080,
+      "delay": 4580,
+      "country_code": "CO",
+      "country_name": "Colombia",
+      "city": "Bogot?",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-08T08:37:18Z",
+      "last_checked": "2026-12-08T12:56:51Z",
       "health_score": 0
     }
   ]

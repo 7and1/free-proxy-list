@@ -1,6 +1,4 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-111.119.162.248,10977,PK,Pakistan,,,,,,SOCKS5,Unknown,34,5272,2026-12-07T09:36:19Z
-111.119.162.248,10970,PK,Pakistan,,,,,,HTTP|HTTPS|SOCKS4|SOCKS5,Unknown,19,2780,2026-12-07T08:19:25Z
-111.119.162.248,10945,PK,Pakistan,,,,,,SOCKS5,Unknown,20,4454,2026-12-07T08:03:17Z
-111.119.162.248,10968,PK,Pakistan,,,,,,SOCKS4|SOCKS5,Unknown,8,1823,2026-12-07T06:55:26Z
-103.225.221.18,5678,PK,Pakistan,,,,,,SOCKS4,Unknown,0,1200,2026-12-07T06:27:35Z
+58.65.142.254,8125,PK,Pakistan,Faisalabad,,,,,SOCKS4,Unknown,0,3420,2026-12-08T11:03:12Z
+103.225.221.18,5678,PK,Pakistan,,,,,,SOCKS4,Unknown,0,1280,2026-12-08T10:48:30Z
+111.119.162.248,10962,PK,Pakistan,,,,,,HTTPS,Unknown,0,5100,2026-12-08T07:08:13Z

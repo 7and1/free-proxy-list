@@ -1,14 +1,40 @@
 {
   "data": [
     {
+      "host": "43.135.145.201",
+      "ip": "43.135.145.201",
+      "port": 10808,
+      "delay": 520,
+      "country_code": "US",
+      "country_name": "United States",
+      "city": "Santa Clara",
+      "checks_up": 99,
+      "checks_down": 88,
+      "anon": 0,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 1,
+      "protocols": [
+        "SOCKS5"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 52,
+      "last_seen": "2026-12-08T12:58:44Z",
+      "last_checked": "2026-12-08T13:04:34Z",
+      "health_score": 0
+    },
+    {
       "host": "162.214.3.183",
       "ip": "162.214.3.183",
       "port": 3128,
-      "delay": 1340,
+      "delay": 3080,
       "country_code": "US",
       "country_name": "United States",
       "checks_up": 0,
-      "checks_down": 2,
+      "checks_down": 3,
       "anon": 4,
       "http": 0,
       "ssl": 1,
@@ -21,33 +47,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-07T09:33:15Z",
-      "last_checked": "2026-12-07T11:24:15Z",
-      "health_score": 0
-    },
-    {
-      "host": "72.56.32.184",
-      "ip": "72.56.32.184",
-      "port": 1080,
-      "delay": 1763,
-      "country_code": "US",
-      "country_name": "United States",
-      "checks_up": 8,
-      "checks_down": 87,
-      "anon": 0,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 0,
-      "socks5": 1,
-      "protocols": [
-        "SOCKS5"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Transparent",
-      "uptime": 8,
-      "last_seen": "2026-12-06T08:17:02Z",
-      "last_checked": "2026-12-07T11:12:30Z",
+      "last_seen": "2026-12-08T11:09:19Z",
+      "last_checked": "2026-12-08T13:02:43Z",
       "health_score": 0
     }
   ]

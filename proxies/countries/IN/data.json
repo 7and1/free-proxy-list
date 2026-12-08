@@ -1,41 +1,14 @@
 {
   "data": [
     {
-      "host": "106.51.36.181",
-      "ip": "106.51.36.181",
-      "port": 8080,
-      "delay": 1941,
+      "host": "103.137.148.253",
+      "ip": "103.137.148.253",
+      "port": 1080,
+      "delay": 2380,
       "country_code": "IN",
       "country_name": "India",
-      "city": "Bengaluru",
-      "checks_up": 6,
-      "checks_down": 0,
-      "anon": 4,
-      "http": 1,
-      "ssl": 0,
-      "socks4": 0,
-      "socks5": 0,
-      "protocols": [
-        "HTTP"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 100,
-      "last_seen": "2026-12-07T11:15:15Z",
-      "last_checked": "2026-12-07T11:25:48Z",
-      "health_score": 85
-    },
-    {
-      "host": "122.15.255.229",
-      "ip": "122.15.255.229",
-      "port": 60606,
-      "delay": 4460,
-      "country_code": "IN",
-      "country_name": "India",
-      "city": "Mumbai",
       "checks_up": 0,
-      "checks_down": 2,
+      "checks_down": 3,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -48,8 +21,33 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-07T06:27:36Z",
-      "last_checked": "2026-12-07T11:15:24Z",
+      "last_seen": "2026-12-08T12:19:16Z",
+      "last_checked": "2026-12-08T12:57:23Z",
+      "health_score": 0
+    },
+    {
+      "host": "103.155.131.38",
+      "ip": "103.155.131.38",
+      "port": 1080,
+      "delay": 2320,
+      "country_code": "IN",
+      "country_name": "India",
+      "checks_up": 0,
+      "checks_down": 3,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-08T12:13:09Z",
+      "last_checked": "2026-12-08T12:52:39Z",
       "health_score": 0
     }
   ]

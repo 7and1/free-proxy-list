@@ -1,3 +1,2 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-167.250.137.129,1080,BR,Brazil,Pedra Branca,,,,,SOCKS4,Unknown,0,1720,2026-12-07T10:11:06Z
-177.131.121.234,5432,BR,Brazil,Chapec?,,,,,SOCKS4,Unknown,0,1960,2026-12-07T06:27:33Z
+200.196.63.134,4145,BR,Brazil,Rio de Janeiro,,,,,SOCKS4,Unknown,0,1800,2026-12-08T11:03:14Z

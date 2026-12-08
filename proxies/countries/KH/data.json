@@ -1,0 +1,56 @@
+{
+  "data": [
+    {
+      "host": "203.95.198.185",
+      "ip": "203.95.198.185",
+      "port": 8080,
+      "delay": 1660,
+      "country_code": "KH",
+      "country_name": "Cambodia",
+      "city": "Phnom Penh",
+      "checks_up": 0,
+      "checks_down": 4,
+      "anon": 4,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-08T12:58:42Z",
+      "last_checked": "2026-12-08T12:53:49Z",
+      "health_score": 0
+    },
+    {
+      "host": "103.216.50.210",
+      "ip": "103.216.50.210",
+      "port": 1080,
+      "delay": 5100,
+      "country_code": "KH",
+      "country_name": "Cambodia",
+      "city": "Phnom Penh",
+      "checks_up": 0,
+      "checks_down": 4,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-08T10:48:28Z",
+      "last_checked": "2026-12-08T12:58:20Z",
+      "health_score": 0
+    }
+  ]
+}

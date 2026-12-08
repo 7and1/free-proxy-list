@@ -4,12 +4,12 @@
       "host": "45.71.114.147",
       "ip": "45.71.114.147",
       "port": 999,
-      "delay": 8895,
+      "delay": 6287,
       "country_code": "EC",
       "country_name": "Ecuador",
       "city": "Guayaquil",
-      "checks_up": 204,
-      "checks_down": 3692,
+      "checks_up": 209,
+      "checks_down": 3777,
       "anon": 0,
       "http": 1,
       "ssl": 0,
@@ -23,7 +23,7 @@
       "reported_anonymity_level": "Transparent",
       "uptime": 5,
       "last_seen": "2026-12-06T20:03:25Z",
-      "last_checked": "2026-12-07T11:16:46Z",
+      "last_checked": "2026-12-08T12:55:02Z",
       "health_score": 0
     }
   ]

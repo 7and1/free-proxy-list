@@ -1,15 +1,16 @@
 {
   "data": [
     {
-      "host": "154.59.56.74",
-      "ip": "154.59.56.74",
+      "host": "45.230.168.37",
+      "ip": "45.230.168.37",
       "port": 999,
-      "delay": 5684,
+      "delay": 5960,
       "country_code": "VE",
       "country_name": "Venezuela",
-      "checks_up": 21914,
-      "checks_down": 8438,
-      "anon": 4,
+      "city": "Caracas",
+      "checks_up": 1120,
+      "checks_down": 4602,
+      "anon": 0,
       "http": 1,
       "ssl": 0,
       "socks4": 0,
@@ -19,10 +20,10 @@
       ],
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 72,
-      "last_seen": "2026-12-07T06:23:23Z",
-      "last_checked": "2026-12-07T11:09:24Z",
+      "reported_anonymity_level": "Transparent",
+      "uptime": 19,
+      "last_seen": "2026-12-08T10:26:06Z",
+      "last_checked": "2026-12-08T12:55:25Z",
       "health_score": 0
     }
   ]

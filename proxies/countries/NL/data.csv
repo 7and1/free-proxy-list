@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-172.233.49.176,9658,NL,Netherlands,Amsterdam,,,,,HTTP,Unknown,45,2364,2026-12-07T00:43:30Z

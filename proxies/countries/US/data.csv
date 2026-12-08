@@ -1,3 +1,3 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-162.214.3.183,3128,US,United States,,,,,,HTTPS,Unknown,0,1340,2026-12-07T09:33:15Z
-72.56.32.184,1080,US,United States,,,,,,SOCKS5,Unknown,8,1763,2026-12-06T08:17:02Z
+43.135.145.201,10808,US,United States,Santa Clara,,,,,SOCKS5,Unknown,52,520,2026-12-08T12:58:44Z
+162.214.3.183,3128,US,United States,,,,,,HTTPS,Unknown,0,3080,2026-12-08T11:09:19Z
