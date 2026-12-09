@@ -1,39 +1,14 @@
 {
   "data": [
     {
-      "host": "103.137.148.253",
-      "ip": "103.137.148.253",
-      "port": 1080,
-      "delay": 2380,
-      "country_code": "IN",
-      "country_name": "India",
-      "checks_up": 0,
-      "checks_down": 3,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-08T12:19:16Z",
-      "last_checked": "2026-12-08T12:57:23Z",
-      "health_score": 0
-    },
-    {
       "host": "103.155.131.38",
       "ip": "103.155.131.38",
       "port": 1080,
-      "delay": 2320,
+      "delay": 2240,
       "country_code": "IN",
       "country_name": "India",
       "checks_up": 0,
-      "checks_down": 3,
+      "checks_down": 2,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -46,8 +21,33 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-08T12:13:09Z",
-      "last_checked": "2026-12-08T12:52:39Z",
+      "last_seen": "2026-12-09T14:17:13Z",
+      "last_checked": "2026-12-09T14:35:59Z",
+      "health_score": 0
+    },
+    {
+      "host": "103.162.225.59",
+      "ip": "103.162.225.59",
+      "port": 1080,
+      "delay": 2340,
+      "country_code": "IN",
+      "country_name": "India",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-09T11:44:58Z",
+      "last_checked": "2026-12-09T14:30:38Z",
       "health_score": 0
     }
   ]

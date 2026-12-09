@@ -1,29 +1,55 @@
 {
   "data": [
     {
-      "host": "182.53.96.56",
-      "ip": "182.53.96.56",
-      "port": 4145,
-      "delay": 4320,
+      "host": "1.4.141.44",
+      "ip": "1.4.141.44",
+      "port": 8080,
+      "delay": 5232,
       "country_code": "TH",
       "country_name": "Thailand",
-      "city": "Bangkok",
-      "checks_up": 0,
-      "checks_down": 3,
-      "anon": 4,
-      "http": 0,
+      "city": "Phon Phisai",
+      "checks_up": 461,
+      "checks_down": 3422,
+      "anon": 0,
+      "http": 1,
       "ssl": 0,
-      "socks4": 1,
+      "socks4": 0,
       "socks5": 0,
       "protocols": [
-        "SOCKS4"
+        "HTTP"
       ],
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-08T08:22:37Z",
-      "last_checked": "2026-12-08T12:57:25Z",
+      "reported_anonymity_level": "Transparent",
+      "uptime": 11,
+      "last_seen": "2026-12-08T23:42:44Z",
+      "last_checked": "2026-12-09T14:39:18Z",
+      "health_score": 0
+    },
+    {
+      "host": "101.51.121.149",
+      "ip": "101.51.121.149",
+      "port": 8080,
+      "delay": 2193,
+      "country_code": "TH",
+      "country_name": "Thailand",
+      "city": "Bangkok",
+      "checks_up": 447,
+      "checks_down": 3742,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 10,
+      "last_seen": "2026-12-08T23:42:44Z",
+      "last_checked": "2026-12-09T14:39:22Z",
       "health_score": 0
     }
   ]

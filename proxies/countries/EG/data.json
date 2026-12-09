@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "197.164.101.11",
+      "ip": "197.164.101.11",
+      "port": 1981,
+      "delay": 8025,
+      "country_code": "EG",
+      "country_name": "Egypt",
+      "city": "Cairo",
+      "checks_up": 386,
+      "checks_down": 4120,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 8,
+      "last_seen": "2026-12-09T07:09:20Z",
+      "last_checked": "2026-12-09T14:32:39Z",
+      "health_score": 0
+    }
+  ]
+}

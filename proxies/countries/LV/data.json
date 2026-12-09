@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "195.13.182.212",
+      "ip": "195.13.182.212",
+      "port": 8080,
+      "delay": 6286,
+      "country_code": "LV",
+      "country_name": "Latvia",
+      "city": "Riga",
+      "checks_up": 409,
+      "checks_down": 2685,
+      "anon": 0,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 1,
+      "protocols": [
+        "SOCKS5"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 13,
+      "last_seen": "2026-12-08T19:20:44Z",
+      "last_checked": "2026-12-09T14:34:11Z",
+      "health_score": 0
+    }
+  ]
+}

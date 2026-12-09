@@ -1,3 +1,2 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-89.43.31.134,3128,TR,Turkey,,,,,,HTTPS,Unknown,0,900,2026-12-08T13:02:38Z
-85.105.194.113,4153,TR,Turkey,Istanbul,,,,,SOCKS4,Unknown,0,1920,2026-12-08T08:07:08Z
+89.43.31.134,3128,TR,Turkey,,,,,,HTTPS,Unknown,0,860,2026-12-09T09:11:14Z

@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "122.116.125.115",
+      "ip": "122.116.125.115",
+      "port": 8888,
+      "delay": 960,
+      "country_code": "TW",
+      "country_name": "Taiwan",
+      "checks_up": 0,
+      "checks_down": 3,
+      "anon": 4,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-09T08:37:05Z",
+      "last_checked": "2026-12-09T14:26:38Z",
+      "health_score": 0
+    }
+  ]
+}

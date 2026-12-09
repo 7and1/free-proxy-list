@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-190.54.100.74,5678,CL,Chile,Santiago,,,,,SOCKS4,Unknown,0,1960,2026-12-08T10:48:32Z

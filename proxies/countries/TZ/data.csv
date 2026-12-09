@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+154.0.157.196,8080,TZ,Tanzania,,,,,,HTTP,Unknown,22,6857,2026-12-09T04:27:26Z

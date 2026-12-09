@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "109.166.207.162",
+      "ip": "109.166.207.162",
+      "port": 3629,
+      "delay": 4880,
+      "country_code": "RO",
+      "country_name": "Romania",
+      "city": "Plopeni",
+      "checks_up": 0,
+      "checks_down": 4,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-09T11:13:12Z",
+      "last_checked": "2026-12-09T14:37:14Z",
+      "health_score": 0
+    }
+  ]
+}

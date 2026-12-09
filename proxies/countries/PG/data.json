@@ -4,7 +4,7 @@
       "host": "103.99.175.54",
       "ip": "103.99.175.54",
       "port": 8080,
-      "delay": 1260,
+      "delay": 2260,
       "country_code": "PG",
       "country_name": "Papua New Guinea",
       "checks_up": 0,
@@ -21,8 +21,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-08T12:07:07Z",
-      "last_checked": "2026-12-08T12:58:34Z",
+      "last_seen": "2026-12-09T14:09:05Z",
+      "last_checked": "2026-12-09T14:32:53Z",
       "health_score": 0
     }
   ]

@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-105.23.242.198,1080,ZA,South Africa,Durban,,,,,SOCKS4,Unknown,0,1500,2026-12-08T09:05:19Z

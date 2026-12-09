@@ -1,2 +1,3 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-182.53.96.56,4145,TH,Thailand,Bangkok,,,,,SOCKS4,Unknown,0,4320,2026-12-08T08:22:37Z
+1.4.141.44,8080,TH,Thailand,Phon Phisai,,,,,HTTP,Unknown,11,5232,2026-12-08T23:42:44Z
+101.51.121.149,8080,TH,Thailand,Bangkok,,,,,HTTP,Unknown,10,2193,2026-12-08T23:42:44Z
