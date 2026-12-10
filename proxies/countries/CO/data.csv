@@ -1,0 +1,3 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+177.253.226.210,1080,CO,Colombia,Medell?n,,,,,SOCKS4,Unknown,76,1520,2026-12-10T14:19:13Z
+45.167.125.4,999,CO,Colombia,Popay?n,,,,,HTTP,Unknown,23,8746,2026-12-10T15:17:08Z

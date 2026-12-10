@@ -1,40 +1,15 @@
 {
   "data": [
     {
-      "host": "118.91.175.146",
-      "ip": "118.91.175.146",
-      "port": 5678,
-      "delay": 4440,
-      "country_code": "NP",
-      "country_name": "Nepal",
-      "checks_up": 0,
-      "checks_down": 4,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 0,
-      "protocols": [
-        "SOCKS4"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-09T11:18:14Z",
-      "last_checked": "2026-12-09T14:37:14Z",
-      "health_score": 0
-    },
-    {
-      "host": "110.34.1.156",
-      "ip": "110.34.1.156",
+      "host": "110.34.1.212",
+      "ip": "110.34.1.212",
       "port": 1080,
-      "delay": 3460,
+      "delay": 1320,
       "country_code": "NP",
       "country_name": "Nepal",
       "city": "Nepalgunj",
       "checks_up": 0,
-      "checks_down": 3,
+      "checks_down": 2,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -47,8 +22,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-09T10:15:11Z",
-      "last_checked": "2026-12-09T14:31:40Z",
+      "last_seen": "2026-12-10T16:07:14Z",
+      "last_checked": "2026-12-10T16:40:55Z",
       "health_score": 0
     }
   ]

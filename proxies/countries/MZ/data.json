@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "160.119.159.98",
+      "ip": "160.119.159.98",
+      "port": 1080,
+      "delay": 1340,
+      "country_code": "MZ",
+      "country_name": "Mozambique",
+      "checks_up": 0,
+      "checks_down": 1,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-10T11:25:09Z",
+      "last_checked": "2026-12-10T16:30:16Z",
+      "health_score": 0
+    }
+  ]
+}

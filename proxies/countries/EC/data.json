@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "177.234.222.109",
+      "ip": "177.234.222.109",
+      "port": 999,
+      "delay": 6422,
+      "country_code": "EC",
+      "country_name": "Ecuador",
+      "city": "Quito",
+      "checks_up": 396,
+      "checks_down": 4364,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 8,
+      "last_seen": "2026-12-10T15:30:21Z",
+      "last_checked": "2026-12-10T16:43:37Z",
+      "health_score": 0
+    }
+  ]
+}

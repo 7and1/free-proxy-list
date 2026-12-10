@@ -1,7 +1,5 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-162.214.3.183,3128,US,United States,,,,,,HTTPS,Unknown,0,160,2026-12-09T13:45:56Z
-43.166.137.178,8888,US,United States,Ashburn,,,,,HTTP,Unknown,0,1660,2026-12-09T12:06:39Z
-167.99.8.113,8007,US,United States,North Bergen,,,,,HTTP,Unknown,8,1590,2026-12-09T02:16:23Z
-167.99.8.113,8005,US,United States,North Bergen,,,,,HTTP,Unknown,10,3956,2026-12-09T00:11:51Z
-167.99.8.113,8009,US,United States,North Bergen,,,,,HTTP,Unknown,9,852,2026-12-08T22:16:00Z
-172.86.84.97,1085,US,United States,Ogden,,,,,SOCKS5,Unknown,11,2052,2026-12-08T13:21:43Z
+12.109.102.86,64312,US,United States,Parkersburg,,,,,SOCKS4,Unknown,0,260,2026-12-10T15:51:12Z
+162.214.3.183,3128,US,United States,,,,,,HTTPS,Unknown,0,4120,2026-12-10T13:53:07Z
+167.99.8.113,8007,US,United States,North Bergen,,,,,HTTP,Unknown,8,424,2026-12-09T02:16:23Z
+172.86.84.97,1085,US,United States,Ogden,,,,,SOCKS5,Unknown,10,2052,2026-12-08T13:21:43Z

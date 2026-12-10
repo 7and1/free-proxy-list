@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "113.161.185.160",
+      "ip": "113.161.185.160",
+      "port": 1080,
+      "delay": 2260,
+      "country_code": "VN",
+      "country_name": "Vietnam",
+      "city": "M? Tho",
+      "checks_up": 0,
+      "checks_down": 1,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-10T12:01:19Z",
+      "last_checked": "2026-12-10T16:30:16Z",
+      "health_score": 0
+    }
+  ]
+}

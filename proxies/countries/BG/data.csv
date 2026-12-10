@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+77.238.79.111,5678,BG,Bulgaria,Sofia,,,,,SOCKS4,Unknown,0,4280,2026-12-10T11:47:12Z
