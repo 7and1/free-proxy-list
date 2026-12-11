@@ -1,15 +1,15 @@
 {
   "data": [
     {
-      "host": "197.164.101.14",
-      "ip": "197.164.101.14",
-      "port": 1976,
-      "delay": 4871,
+      "host": "41.33.173.82",
+      "ip": "41.33.173.82",
+      "port": 8080,
+      "delay": 5081,
       "country_code": "EG",
       "country_name": "Egypt",
       "city": "Cairo",
-      "checks_up": 580,
-      "checks_down": 4335,
+      "checks_up": 35,
+      "checks_down": 89,
       "anon": 0,
       "http": 1,
       "ssl": 0,
@@ -21,34 +21,9 @@
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
       "reported_anonymity_level": "Transparent",
-      "uptime": 11,
-      "last_seen": "2026-12-10T15:22:58Z",
-      "last_checked": "2026-12-10T16:31:46Z",
-      "health_score": 0
-    },
-    {
-      "host": "213.131.85.28",
-      "ip": "213.131.85.28",
-      "port": 1981,
-      "delay": 820,
-      "country_code": "EG",
-      "country_name": "Egypt",
-      "checks_up": 0,
-      "checks_down": 1,
-      "anon": 3,
-      "http": 1,
-      "ssl": 0,
-      "socks4": 0,
-      "socks5": 0,
-      "protocols": [
-        "HTTP"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Anonymous",
-      "uptime": 0,
-      "last_seen": "2026-12-10T15:17:13Z",
-      "last_checked": "2026-12-10T16:35:00Z",
+      "uptime": 28,
+      "last_seen": "2026-12-11T14:19:29Z",
+      "last_checked": "2026-12-11T17:53:35Z",
       "health_score": 0
     }
   ]

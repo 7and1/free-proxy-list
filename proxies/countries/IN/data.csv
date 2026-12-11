@@ -1,3 +1,5 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-103.48.68.30,83,IN,India,Hyderabad,,,,,HTTP,Unknown,7,6580,2026-12-10T15:09:31Z
-103.139.242.210,83,IN,India,Pune,,,,,HTTP,Unknown,0,4640,2026-12-10T14:57:34Z
+80.225.231.172,9090,IN,India,Mumbai,,,,,HTTP,Unknown,12,4581,2026-12-11T16:48:27Z
+103.97.94.22,4153,IN,India,,,,,,SOCKS4,Unknown,0,4480,2026-12-11T14:15:21Z
+123.253.124.28,5678,IN,India,Udaipur,,,,,SOCKS4,Unknown,0,3420,2026-12-11T13:45:20Z
+103.254.57.227,48293,IN,India,,,,,,SOCKS4,Unknown,0,1420,2026-12-11T13:45:09Z

@@ -1,10 +1,35 @@
 {
   "data": [
     {
-      "host": "77.238.79.111",
-      "ip": "77.238.79.111",
-      "port": 5678,
-      "delay": 4280,
+      "host": "79.110.118.15",
+      "ip": "79.110.118.15",
+      "port": 1080,
+      "delay": 1860,
+      "country_code": "BG",
+      "country_name": "Bulgaria",
+      "checks_up": 0,
+      "checks_down": 3,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-11T17:13:48Z",
+      "last_checked": "2026-12-11T17:56:15Z",
+      "health_score": 0
+    },
+    {
+      "host": "46.10.198.10",
+      "ip": "46.10.198.10",
+      "port": 4153,
+      "delay": 4860,
       "country_code": "BG",
       "country_name": "Bulgaria",
       "city": "Sofia",
@@ -22,8 +47,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-10T11:47:12Z",
-      "last_checked": "2026-12-10T16:36:01Z",
+      "last_seen": "2026-12-11T15:28:43Z",
+      "last_checked": "2026-12-11T17:44:47Z",
       "health_score": 0
     }
   ]

@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "105.28.176.41",
+      "ip": "105.28.176.41",
+      "port": 9812,
+      "delay": 7483,
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "checks_up": 504,
+      "checks_down": 4467,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 10,
+      "last_seen": "2026-12-11T16:39:41Z",
+      "last_checked": "2026-12-11T17:51:22Z",
+      "health_score": 0
+    }
+  ]
+}

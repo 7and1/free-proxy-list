@@ -1,0 +1,4 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+203.150.128.249,8080,TH,Thailand,Bangkok,,,,,HTTP,Unknown,100,1095,2026-12-11T16:09:52Z
+49.0.85.207,1080,TH,Thailand,Bangkok,,,,,SOCKS4,Unknown,0,1320,2026-12-11T17:58:17Z
+101.109.245.200,4153,TH,Thailand,Bangkok,,,,,SOCKS4,Unknown,0,1260,2026-12-11T15:52:23Z

@@ -1,2 +1,2 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-113.161.185.160,1080,VN,Vietnam,M? Tho,,,,,SOCKS4,Unknown,0,2260,2026-12-10T12:01:19Z
+103.190.120.79,10001,VN,Vietnam,Ho Chi Minh City,,,,,HTTP,Unknown,33,7750,2026-12-11T16:35:01Z

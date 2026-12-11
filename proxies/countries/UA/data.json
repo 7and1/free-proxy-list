@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "188.191.18.66",
+      "ip": "188.191.18.66",
+      "port": 1080,
+      "delay": 960,
+      "country_code": "UA",
+      "country_name": "Ukraine",
+      "checks_up": 0,
+      "checks_down": 3,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-11T17:13:40Z",
+      "last_checked": "2026-12-11T17:56:15Z",
+      "health_score": 0
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 {
   "data": [
     {
-      "host": "123.200.15.226",
-      "ip": "123.200.15.226",
-      "port": 1080,
-      "delay": 3340,
+      "host": "203.188.245.98",
+      "ip": "203.188.245.98",
+      "port": 52837,
+      "delay": 3300,
       "country_code": "BD",
       "country_name": "Bangladesh",
       "checks_up": 0,
-      "checks_down": 4,
+      "checks_down": 3,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -21,8 +21,33 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-10T16:09:20Z",
-      "last_checked": "2026-12-10T16:42:53Z",
+      "last_seen": "2026-12-11T17:13:46Z",
+      "last_checked": "2026-12-11T17:56:15Z",
+      "health_score": 0
+    },
+    {
+      "host": "160.202.146.48",
+      "ip": "160.202.146.48",
+      "port": 8080,
+      "delay": 3953,
+      "country_code": "BD",
+      "country_name": "Bangladesh",
+      "checks_up": 1232,
+      "checks_down": 3926,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 23,
+      "last_seen": "2026-12-11T16:48:33Z",
+      "last_checked": "2026-12-11T17:55:35Z",
       "health_score": 0
     }
   ]

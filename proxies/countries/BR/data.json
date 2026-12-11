@@ -1,0 +1,56 @@
+{
+  "data": [
+    {
+      "host": "201.87.244.226",
+      "ip": "201.87.244.226",
+      "port": 5050,
+      "delay": 7305,
+      "country_code": "BR",
+      "country_name": "Brazil",
+      "city": "Bras?lia",
+      "checks_up": 571,
+      "checks_down": 1579,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 26,
+      "last_seen": "2026-12-11T16:53:05Z",
+      "last_checked": "2026-12-11T17:53:07Z",
+      "health_score": 0
+    },
+    {
+      "host": "138.36.188.49",
+      "ip": "138.36.188.49",
+      "port": 8787,
+      "delay": 4762,
+      "country_code": "BR",
+      "country_name": "Brazil",
+      "city": "Cod?",
+      "checks_up": 216,
+      "checks_down": 873,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 19,
+      "last_seen": "2026-12-11T16:53:02Z",
+      "last_checked": "2026-12-11T17:45:44Z",
+      "health_score": 0
+    }
+  ]
+}

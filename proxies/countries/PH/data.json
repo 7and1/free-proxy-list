@@ -1,0 +1,56 @@
+{
+  "data": [
+    {
+      "host": "180.191.125.194",
+      "ip": "180.191.125.194",
+      "port": 3128,
+      "delay": 4585,
+      "country_code": "PH",
+      "country_name": "Philippines",
+      "city": "Cagayan de Oro",
+      "checks_up": 933,
+      "checks_down": 1920,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 32,
+      "last_seen": "2026-12-11T16:39:40Z",
+      "last_checked": "2026-12-11T17:59:33Z",
+      "health_score": 0
+    },
+    {
+      "host": "119.93.82.236",
+      "ip": "119.93.82.236",
+      "port": 1080,
+      "delay": 4280,
+      "country_code": "PH",
+      "country_name": "Philippines",
+      "city": "Cabuyao",
+      "checks_up": 0,
+      "checks_down": 1,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-11T12:51:21Z",
+      "last_checked": "2026-12-11T18:00:09Z",
+      "health_score": 0
+    }
+  ]
+}

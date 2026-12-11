@@ -1,29 +1,29 @@
 {
   "data": [
     {
-      "host": "113.161.185.160",
-      "ip": "113.161.185.160",
-      "port": 1080,
-      "delay": 2260,
+      "host": "103.190.120.79",
+      "ip": "103.190.120.79",
+      "port": 10001,
+      "delay": 7750,
       "country_code": "VN",
       "country_name": "Vietnam",
-      "city": "M? Tho",
-      "checks_up": 0,
-      "checks_down": 1,
-      "anon": 4,
-      "http": 0,
+      "city": "Ho Chi Minh City",
+      "checks_up": 6,
+      "checks_down": 12,
+      "anon": 0,
+      "http": 1,
       "ssl": 0,
-      "socks4": 1,
+      "socks4": 0,
       "socks5": 0,
       "protocols": [
-        "SOCKS4"
+        "HTTP"
       ],
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 0,
-      "last_seen": "2026-12-10T12:01:19Z",
-      "last_checked": "2026-12-10T16:30:16Z",
+      "reported_anonymity_level": "Transparent",
+      "uptime": 33,
+      "last_seen": "2026-12-11T16:35:01Z",
+      "last_checked": "2026-12-11T17:53:37Z",
       "health_score": 0
     }
   ]

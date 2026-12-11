@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "114.108.177.104",
+      "ip": "114.108.177.104",
+      "port": 60984,
+      "delay": 5100,
+      "country_code": "KR",
+      "country_name": "Korea",
+      "checks_up": 0,
+      "checks_down": 1,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-11T12:37:22Z",
+      "last_checked": "2026-12-11T17:49:31Z",
+      "health_score": 0
+    }
+  ]
+}
