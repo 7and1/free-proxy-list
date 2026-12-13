@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-41.33.173.82,8080,EG,Egypt,Cairo,,,,,HTTP,Unknown,28,5081,2026-12-11T14:19:29Z

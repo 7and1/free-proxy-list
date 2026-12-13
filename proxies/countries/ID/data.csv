@@ -1,7 +1,4 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-103.23.100.9,1080,ID,Indonesia,,,,,,SOCKS4,Unknown,0,1120,2026-12-11T17:13:19Z
-182.253.144.20,4153,ID,Indonesia,Bandung,,,,,SOCKS4,Unknown,0,3320,2026-12-11T17:13:17Z
-36.95.82.69,1080,ID,Indonesia,Central Jakarta,,,,,SOCKS4,Unknown,0,3200,2026-12-11T17:13:11Z
-45.198.20.28,1080,ID,Indonesia,,,,,,SOCKS5,Unknown,16,4585,2026-12-11T16:52:59Z
-103.175.240.64,1080,ID,Indonesia,,,,,,SOCKS4,Unknown,0,1200,2026-12-11T15:54:20Z
-154.18.255.146,1111,ID,Indonesia,Karawang,,,,,HTTP,Unknown,54,8367,2026-12-11T14:09:11Z
+163.128.137.239,1080,ID,Indonesia,,,,,,SOCKS4,Unknown,0,5100,2026-12-13T14:17:36Z
+180.211.93.105,3108,ID,Indonesia,Bekasi,,,,,SOCKS4,Unknown,0,3720,2026-12-13T14:17:24Z
+112.78.138.164,5678,ID,Indonesia,,,,,,SOCKS4,Unknown,0,4220,2026-12-13T14:05:13Z

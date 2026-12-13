@@ -1,15 +1,41 @@
 {
   "data": [
     {
-      "host": "45.191.235.53",
-      "ip": "45.191.235.53",
-      "port": 999,
-      "delay": 4246,
+      "host": "181.205.207.66",
+      "ip": "181.205.207.66",
+      "port": 1080,
+      "delay": 3600,
       "country_code": "CO",
       "country_name": "Colombia",
-      "city": "Ibague",
-      "checks_up": 1516,
-      "checks_down": 5060,
+      "city": "Medell?n",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-13T14:05:12Z",
+      "last_checked": "2026-12-13T15:36:51Z",
+      "health_score": 0
+    },
+    {
+      "host": "181.204.81.180",
+      "ip": "181.204.81.180",
+      "port": 999,
+      "delay": 5340,
+      "country_code": "CO",
+      "country_name": "Colombia",
+      "city": "Pereira",
+      "checks_up": 789,
+      "checks_down": 4888,
       "anon": 0,
       "http": 1,
       "ssl": 0,
@@ -21,9 +47,9 @@
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
       "reported_anonymity_level": "Transparent",
-      "uptime": 23,
-      "last_seen": "2026-12-11T16:49:56Z",
-      "last_checked": "2026-12-11T17:47:39Z",
+      "uptime": 13,
+      "last_seen": "2026-12-13T07:38:08Z",
+      "last_checked": "2026-12-13T15:51:32Z",
       "health_score": 0
     }
   ]

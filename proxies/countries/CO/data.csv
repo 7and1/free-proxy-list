@@ -1,2 +1,3 @@
 ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
-45.191.235.53,999,CO,Colombia,Ibague,,,,,HTTP,Unknown,23,4246,2026-12-11T16:49:56Z
+181.205.207.66,1080,CO,Colombia,Medell?n,,,,,SOCKS4,Unknown,0,3600,2026-12-13T14:05:12Z
+181.204.81.180,999,CO,Colombia,Pereira,,,,,HTTP,Unknown,13,5340,2026-12-13T07:38:08Z
