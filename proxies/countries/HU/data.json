@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "84.2.239.42",
+      "ip": "84.2.239.42",
+      "port": 4153,
+      "delay": 760,
+      "country_code": "HU",
+      "country_name": "Hungary",
+      "city": "Hajd?n?n?s",
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-28T05:57:09Z",
+      "last_checked": "2026-12-28T09:39:58Z",
+      "health_score": 0
+    }
+  ]
+}

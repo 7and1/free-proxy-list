@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "102.132.17.30",
+      "ip": "102.132.17.30",
+      "port": 1080,
+      "delay": 1060,
+      "country_code": "CM",
+      "country_name": "Cameroon",
+      "city": "Douala",
+      "checks_up": 0,
+      "checks_down": 3,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-28T09:25:14Z",
+      "last_checked": "2026-12-28T09:40:12Z",
+      "health_score": 0
+    }
+  ]
+}

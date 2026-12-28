@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "host": "92.4.131.166",
+      "ip": "92.4.131.166",
+      "port": 3128,
+      "delay": 1040,
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "city": "Johannesburg",
+      "checks_up": 0,
+      "checks_down": 3,
+      "anon": 4,
+      "http": 1,
+      "ssl": 1,
+      "socks4": 1,
+      "socks5": 1,
+      "protocols": [
+        "HTTP",
+        "HTTPS",
+        "SOCKS4",
+        "SOCKS5"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-28T07:15:08Z",
+      "last_checked": "2026-12-28T09:36:51Z",
+      "health_score": 0
+    }
+  ]
+}

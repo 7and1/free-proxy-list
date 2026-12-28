@@ -1,14 +1,15 @@
 {
   "data": [
     {
-      "host": "203.156.190.5",
-      "ip": "203.156.190.5",
-      "port": 5678,
+      "host": "119.63.95.3",
+      "ip": "119.63.95.3",
+      "port": 4153,
       "delay": 5100,
       "country_code": "TH",
       "country_name": "Thailand",
+      "city": "Mueang Samut Prakan",
       "checks_up": 0,
-      "checks_down": 4,
+      "checks_down": 2,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -21,8 +22,8 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-13T14:05:11Z",
-      "last_checked": "2026-12-13T15:45:43Z",
+      "last_seen": "2026-12-28T07:03:16Z",
+      "last_checked": "2026-12-28T09:39:58Z",
       "health_score": 0
     }
   ]

@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "197.157.192.168",
+      "ip": "197.157.192.168",
+      "port": 1080,
+      "delay": 1540,
+      "country_code": "BI",
+      "country_name": "Burundi",
+      "checks_up": 0,
+      "checks_down": 3,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-28T05:51:06Z",
+      "last_checked": "2026-12-28T09:40:12Z",
+      "health_score": 0
+    }
+  ]
+}

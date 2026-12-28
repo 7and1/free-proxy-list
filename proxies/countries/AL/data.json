@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "80.78.78.106",
+      "ip": "80.78.78.106",
+      "port": 65530,
+      "delay": 720,
+      "country_code": "AL",
+      "country_name": "Albania",
+      "city": "Tirana",
+      "checks_up": 0,
+      "checks_down": 4,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-28T03:44:11Z",
+      "last_checked": "2026-12-28T09:28:13Z",
+      "health_score": 0
+    }
+  ]
+}

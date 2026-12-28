@@ -1,30 +1,29 @@
 {
   "data": [
     {
-      "host": "38.7.195.88",
-      "ip": "38.7.195.88",
-      "port": 999,
-      "delay": 6927,
+      "host": "190.54.100.74",
+      "ip": "190.54.100.74",
+      "port": 5678,
+      "delay": 3380,
       "country_code": "CL",
       "country_name": "Chile",
       "city": "Santiago",
-      "checks_up": 108,
-      "checks_down": 2015,
-      "anon": 0,
-      "http": 1,
-      "ssl": 1,
-      "socks4": 0,
+      "checks_up": 0,
+      "checks_down": 2,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
       "socks5": 0,
       "protocols": [
-        "HTTP",
-        "HTTPS"
+        "SOCKS4"
       ],
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
-      "reported_anonymity_level": "Transparent",
-      "uptime": 5,
-      "last_seen": "2026-12-13T11:50:25Z",
-      "last_checked": "2026-12-13T15:51:45Z",
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-28T05:57:15Z",
+      "last_checked": "2026-12-28T09:39:58Z",
       "health_score": 0
     }
   ]

@@ -1,0 +1,56 @@
+{
+  "data": [
+    {
+      "host": "113.161.185.160",
+      "ip": "113.161.185.160",
+      "port": 1080,
+      "delay": 2280,
+      "country_code": "VN",
+      "country_name": "Vietnam",
+      "city": "M? Tho",
+      "checks_up": 0,
+      "checks_down": 5,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-28T09:25:15Z",
+      "last_checked": "2026-12-28T09:42:09Z",
+      "health_score": 0
+    },
+    {
+      "host": "103.81.86.170",
+      "ip": "103.81.86.170",
+      "port": 8888,
+      "delay": 1567,
+      "country_code": "VN",
+      "country_name": "Vietnam",
+      "city": "Hanoi",
+      "checks_up": 1627,
+      "checks_down": 238,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 87,
+      "last_seen": "2026-12-28T05:49:17Z",
+      "last_checked": "2026-12-28T09:30:35Z",
+      "health_score": 0
+    }
+  ]
+}

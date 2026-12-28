@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+190.14.5.164,5678,GT,Guatemala,,,,,,SOCKS4,Unknown,0,3520,2026-12-28T07:07:17Z

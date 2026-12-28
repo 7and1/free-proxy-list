@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+92.4.131.166,3128,ZA,South Africa,Johannesburg,,,,,HTTP|HTTPS|SOCKS4|SOCKS5,Unknown,0,1040,2026-12-28T07:15:08Z

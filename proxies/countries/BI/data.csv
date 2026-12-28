@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,city,region,asn,asn_name,org,protocols,anonymity,uptime,delay_ms,last_seen
+197.157.192.168,1080,BI,Burundi,,,,,,SOCKS4,Unknown,0,1540,2026-12-28T05:51:06Z

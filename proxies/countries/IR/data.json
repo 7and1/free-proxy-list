@@ -1,0 +1,54 @@
+{
+  "data": [
+    {
+      "host": "80.191.46.61",
+      "ip": "80.191.46.61",
+      "port": 1099,
+      "delay": 920,
+      "country_code": "IR",
+      "country_name": "Iran",
+      "checks_up": 0,
+      "checks_down": 1,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-28T03:46:58Z",
+      "last_checked": "2026-12-28T09:25:21Z",
+      "health_score": 0
+    },
+    {
+      "host": "46.100.44.35",
+      "ip": "46.100.44.35",
+      "port": 1086,
+      "delay": 940,
+      "country_code": "IR",
+      "country_name": "Iran",
+      "checks_up": 0,
+      "checks_down": 4,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 0,
+      "protocols": [
+        "SOCKS4"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 0,
+      "last_seen": "2026-12-28T03:46:57Z",
+      "last_checked": "2026-12-28T09:28:09Z",
+      "health_score": 0
+    }
+  ]
+}

@@ -1,14 +1,15 @@
 {
   "data": [
     {
-      "host": "103.155.131.38",
-      "ip": "103.155.131.38",
-      "port": 1080,
-      "delay": 2300,
+      "host": "103.76.190.37",
+      "ip": "103.76.190.37",
+      "port": 31756,
+      "delay": 1280,
       "country_code": "IN",
       "country_name": "India",
+      "city": "Vellore",
       "checks_up": 0,
-      "checks_down": 2,
+      "checks_down": 5,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -21,15 +22,15 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-13T14:17:33Z",
-      "last_checked": "2026-12-13T15:52:08Z",
+      "last_seen": "2026-12-28T09:25:14Z",
+      "last_checked": "2026-12-28T09:42:09Z",
       "health_score": 0
     },
     {
       "host": "210.16.86.105",
       "ip": "210.16.86.105",
       "port": 5678,
-      "delay": 1300,
+      "delay": 2360,
       "country_code": "IN",
       "country_name": "India",
       "city": "Chennai",
@@ -47,8 +48,34 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 0,
-      "last_seen": "2026-12-13T14:05:04Z",
-      "last_checked": "2026-12-13T15:44:46Z",
+      "last_seen": "2026-12-28T07:07:17Z",
+      "last_checked": "2026-12-28T09:39:32Z",
+      "health_score": 0
+    },
+    {
+      "host": "103.139.242.210",
+      "ip": "103.139.242.210",
+      "port": 83,
+      "delay": 8208,
+      "country_code": "IN",
+      "country_name": "India",
+      "city": "Pune",
+      "checks_up": 14,
+      "checks_down": 187,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 6,
+      "last_seen": "2026-12-27T19:47:26Z",
+      "last_checked": "2026-12-28T09:39:59Z",
       "health_score": 0
     }
   ]
