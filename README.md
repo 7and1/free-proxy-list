@@ -27,7 +27,7 @@
 
 Daily snapshot of public proxy endpoints exported from Socks5Proxies.com.
 
-> Latest snapshot: **19021** proxies from **37** countries at **Dec 28, 2026, 9:39 AM**.
+> Latest snapshot: **19021** proxies from **37** countries at **Dec 29, 2026, 9:24 AM**.
 
 ## Why this repo exists
 
